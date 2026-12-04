@@ -1,6 +1,6 @@
-name = input("Arjun: ")
+name = input("Enter your name: ")
 
-print("Hello", Arjun)
+print("Hello", name )
 
 print("Welcome to my GitHub journey!")
 
